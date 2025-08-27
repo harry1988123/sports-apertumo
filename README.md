@@ -67,10 +67,10 @@ const filterLeagues = useMemo(()=>{
 
 
 ![screenshot](screenshots/image.png)
-![screenshot](screenshots/imag2.png)
-![screenshot](screenshots/imag3.png)
+![screenshot](screenshots/image2.png)
+![screenshot](screenshots/image3.png)
 ![screenshot](screenshots/image4.png)
-![screenshot](screenshots/imag5.png)
+![screenshot](screenshots/image5.png)
 ![screenshot](screenshots/image6.png)
 
 
